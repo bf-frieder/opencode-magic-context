@@ -1,0 +1,51 @@
+{
+  "version": "0.2.6",
+  "notes": "",
+  "pub_date": "2026-04-12T19:45:20.935Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYWRTY25jWTBLR0wxa3lMdERiRVlRTGtadDd6YWFYSTl0eHlFNFpZdk5jK1l4R0NlSGxTNkhGcUlHcWJKNzhMZzN3VDUrbE9YYXlIaE42eHhUSVVJeXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyODA2CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmQuYXBwLnRhci5negoySUV5d3dGVllwN0laaWh0MERGTTArN21LbkErZzlBQ0lxbExibEtmMEMxNHArOGZ6K28rc0htTmpwYkpKNjNJejkreVJHVWxxN09mRXk1d21KNXpDdz09Cg==",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-darwin-arm64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYWRTY25jWTBLR0wxa3lMdERiRVlRTGtadDd6YWFYSTl0eHlFNFpZdk5jK1l4R0NlSGxTNkhGcUlHcWJKNzhMZzN3VDUrbE9YYXlIaE42eHhUSVVJeXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyODA2CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmQuYXBwLnRhci5negoySUV5d3dGVllwN0laaWh0MERGTTArN21LbkErZzlBQ0lxbExibEtmMEMxNHArOGZ6K28rc0htTmpwYkpKNjNJejkreVJHVWxxN09mRXk1d21KNXpDdz09Cg==",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-darwin-arm64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYVJWd1lWUm9ad2ozTXBqb0szODJKeHpMU0o0VmkxZjZHSTBLRkRNekliSUdKK1BoYTZwVkpyZEhYY3JjNWZzdkhDaUFPU0lHRGF6V3hQbGEzVm9qUXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyODM0CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmQuYXBwLnRhci5negp1MlcwSnI4SWJzTmw5Z28wVkorVi94YW9BS0ZoU0k3ZlA5clF4NW1tUkcyTjBkWUpNb1NGK2Z1TTZBenQwZHVycWNVYjVOdHBEK0ZrVWVmQUh5NDJEdz09Cg==",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-darwin-x64.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYVJWd1lWUm9ad2ozTXBqb0szODJKeHpMU0o0VmkxZjZHSTBLRkRNekliSUdKK1BoYTZwVkpyZEhYY3JjNWZzdkhDaUFPU0lHRGF6V3hQbGEzVm9qUXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyODM0CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmQuYXBwLnRhci5negp1MlcwSnI4SWJzTmw5Z28wVkorVi94YW9BS0ZoU0k3ZlA5clF4NW1tUkcyTjBkWUpNb1NGK2Z1TTZBenQwZHVycWNVYjVOdHBEK0ZrVWVmQUh5NDJEdz09Cg==",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-darwin-x64.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYVpuWGZpTVd4cUxpbytTLzcrQURHcmN5RlVqRGx1V201N0FYNjlYZzZNQndMK0xDQ1grb0d0YUxldW9kbFFGaFlXeUVNOGVZSkJtc0tDbkkxY3VKYUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyOTM4CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmRfMC4yLjZfYW1kNjQuQXBwSW1hZ2UKckpYWDViTGJnQXlmSWVwSS9zL2MxOVBVSUlhV29pRUNUZHZmQkxZT0lWbWViT0lKVWVTY1VYV0R5aEFIeVNpc3FpNll0MDI0cDYyamVPSkdCT2YvRHc9PQo=",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-linux-x64.AppImage"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYVpuWGZpTVd4cUxpbytTLzcrQURHcmN5RlVqRGx1V201N0FYNjlYZzZNQndMK0xDQ1grb0d0YUxldW9kbFFGaFlXeUVNOGVZSkJtc0tDbkkxY3VKYUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyOTM4CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmRfMC4yLjZfYW1kNjQuQXBwSW1hZ2UKckpYWDViTGJnQXlmSWVwSS9zL2MxOVBVSUlhV29pRUNUZHZmQkxZT0lWbWViT0lKVWVTY1VYV0R5aEFIeVNpc3FpNll0MDI0cDYyamVPSkdCT2YvRHc9PQo=",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-linux-x64.AppImage"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYWVFSlNmVk03V3pwVVdpc3RGai9yR2VIT25COW5tREZ4NU05VG1CeXBMWUhzTHcyUXk2MDBjWk43K0VMNVdrWEtNb2tZVGhMN3dZMjB3dExra1FEN3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyOTM4CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmRfMC4yLjZfYW1kNjQuZGViCmNGVEhlbEhPaTlFTlAwYUdleCtOcFB5bk5EcnhoTFhnK0NXTzRIUG1zZ3FVdElJcHQyVW9LVzVmNkFLeEVRZm05bEszUWxKU2t2N2tLQytKQ3VJbENnPT0K",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-linux-x64.deb"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYWZYby8zcjhTdlpjK2R0b2RTUTljRGJycElXUzRZYXFlNG10K0NPL0tGODJ1WHZYbEIxTXhscmNDRVZRSkVWTUNjc2tMUklUR3N6QmNmMXlRN1AzYmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIyOTM4CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmQtMC4yLjYtMS54ODZfNjQucnBtCkhRYTNGYTc2YlhxdWNKMDVJTXVMYURwTjMvVVlHekN4c3F0VVNRUUxHKzRmTG8rS3h0R29tQ0gvOFVrWnRaTDM0Wmp6a0J5NWZoT2UvQW9wUERBc0RBPT0K",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-linux-x64.rpm"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYVZEcU0xQmozZUNpU0U3UFFETUZWNkI4ZFRMYkdONks2LytJeUg0NnhhVlE1aWtleVhuMlRaVlF0M29Ia2JHa1EyV2lJTUhJVmVvTkYxaDZqOE9QUmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIzMTE3CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmRfMC4yLjZfeDY0LXNldHVwLmV4ZQpjZTErVnBtL3U5QnZ6OWVJUDh2NWFpVGxxTjh5L2ZXTmpFek5uejBMK3p1THNLbnY5UjBoUFp3dHJ0MmpzbTZtWkl1dUxTS0lLTmsrU3pTTTVQWTNEQT09Cg==",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-windows-x64.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYVZEcU0xQmozZUNpU0U3UFFETUZWNkI4ZFRMYkdONks2LytJeUg0NnhhVlE1aWtleVhuMlRaVlF0M29Ia2JHa1EyV2lJTUhJVmVvTkYxaDZqOE9QUmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIzMTE3CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmRfMC4yLjZfeDY0LXNldHVwLmV4ZQpjZTErVnBtL3U5QnZ6OWVJUDh2NWFpVGxxTjh5L2ZXTmpFek5uejBMK3p1THNLbnY5UjBoUFp3dHJ0MmpzbTZtWkl1dUxTS0lLTmsrU3pTTTVQWTNEQT09Cg==",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-windows-x64.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdnhoQmxJYUFjYWQ4NFpYWjFjU1hKbnNkdzRxanlyR0RKQVJnWmdCTyt2dm1vdEpwbXY3K1ZNakNocURKby9hUVJ4NHJDVnJ5amZ2MGpiNnByeTVLL2Nhbkpubk1CM3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzc2MDIzMTE3CWZpbGU6TWFnaWMgQ29udGV4dCBEYXNoYm9hcmRfMC4yLjZfeDY0X2VuLVVTLm1zaQpRbzBaTkNaOWYrMXhLTThJbWdFTWhMbWV6OUluOUp2U2R4L1dTZ2xwR2dOaGNGcmdkMFlhaWxROG9sZTRTWTBnWk56YjhncGF0Q3RYVHhWYVJyTjBBQT09Cg==",
+      "url": "https://github.com/cortexkit/opencode-magic-context/releases/download/dashboard-v0.2.6/magic-context-dashboard-windows-x64.msi"
+    }
+  }
+}
