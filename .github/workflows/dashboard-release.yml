@@ -121,10 +121,95 @@ jobs:
           APPLE_API_KEY: ${{ secrets.APPLE_API_KEY }}
           APPLE_API_KEY_PATH: ${{ runner.temp }}/apple-api-key.p8
 
+  # Repackage the Linux .deb into an Arch Linux .pkg.tar.zst
+  package-arch:
+    name: Package for Arch Linux
+    needs: build
+    runs-on: ubuntu-latest
+    container:
+      image: archlinux:base-devel
+    steps:
+      - name: Install dependencies
+        run: |
+          pacman -Syu --noconfirm --needed git debugedit github-cli
+
+      - name: Create non-root build user
+        run: |
+          useradd -m builder
+          echo 'builder ALL=(ALL) NOPASSWD: ALL' >> /etc/sudoers.d/builder
+
+      - name: Download .deb from draft release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ github.ref_name }}"
+          VERSION="${TAG#dashboard-v}"
+          mkdir -p /build && cd /build
+
+          gh release download "$TAG" \
+            --repo "${{ github.repository }}" \
+            --pattern "magic-context-dashboard-linux-x64.deb" \
+            --clobber
+
+          DEB_SHA256=$(sha256sum magic-context-dashboard-linux-x64.deb | cut -d' ' -f1)
+          echo "DEB_SHA256=${DEB_SHA256}" >> $GITHUB_ENV
+          echo "VERSION=${VERSION}" >> $GITHUB_ENV
+
+          chown -R builder:builder /build
+
+      - name: Create PKGBUILD
+        run: |
+          cat > /build/PKGBUILD << PKGBUILD_EOF
+          # Maintainer: Cortexkit <https://github.com/cortexkit>
+          pkgname=magic-context-dashboard
+          pkgver=${VERSION}
+          pkgrel=1
+          pkgdesc="Desktop dashboard for Magic Context - visibility into context state, memory, and diagnostics"
+          arch=('x86_64')
+          url="https://github.com/cortexkit/opencode-magic-context"
+          license=('MIT')
+          depends=('cairo' 'desktop-file-utils' 'gdk-pixbuf2' 'glib2' 'gtk3' 'hicolor-icon-theme' 'libsoup3' 'pango' 'webkit2gtk-4.1')
+          options=('!strip' '!emptydirs')
+          source=("magic-context-dashboard-linux-x64.deb")
+          sha256sums=('${DEB_SHA256}')
+
+          package() {
+            cd "\${srcdir}"
+            ar x magic-context-dashboard-linux-x64.deb
+            tar -xzf data.tar.gz -C "\${pkgdir}"
+          }
+          PKGBUILD_EOF
+
+          # Remove leading whitespace from heredoc (YAML indentation)
+          sed -i 's/^          //' /build/PKGBUILD
+
+          chown -R builder:builder /build
+
+      - name: Build pacman package
+        run: |
+          cd /build
+          sudo -u builder makepkg --noconfirm --nodeps
+          ls -la *.pkg.tar.zst
+
+      - name: Upload .pkg.tar.zst to release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${{ github.ref_name }}"
+          cd /build
+
+          # Rename to match the project's asset naming convention
+          mv magic-context-dashboard-*.pkg.tar.zst magic-context-dashboard-linux-x64.pkg.tar.zst
+
+          gh release upload "$TAG" \
+            magic-context-dashboard-linux-x64.pkg.tar.zst \
+            --repo "${{ github.repository }}" \
+            --clobber
+
   # Deploy latest.json to gh-pages for the updater endpoint
   deploy-updater:
     name: Deploy updater manifest
-    needs: build
+    needs: [build, package-arch]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
